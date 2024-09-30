@@ -1,13 +1,13 @@
-Geleerd:
-- Wat is het verschil tussen relative en absolute positioning?
-- Multi-column layout?
-- Floats
-
 Nog doen:
 - Portflow
 
 Documenteer kort wat je vandaag hebt gedaan
 - Layouts in CSS gemaakt. 
+
 Noem drie dingen die je vandaag hebt geleerd over Layout Modes
+- Wat is het verschil tussen relative en absolute positioning?
+- Multi-column layout?
+- Floats
+
 Schrijf op welke layout modes je nodig hebt voor de leertaak/opdracht van de opdrachtgever
 - Multi-column of grid.
