@@ -22,3 +22,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units#numeric_da
 ### Nog meer leren over
 - Clam
 - CH unit
+
+### Nog doen;
+Filters mooi maken
+Header responsive maken
