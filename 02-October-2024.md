@@ -18,3 +18,7 @@ Leestekst heeft een:
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units#numeric_data_types
 
 - fixed position
+
+### Nog meer leren over
+- Clam
+- CH unit
