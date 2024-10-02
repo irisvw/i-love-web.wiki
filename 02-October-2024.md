@@ -15,3 +15,4 @@ Leestekst heeft een:
 
 
 - vi unit?
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units#numeric_data_types
