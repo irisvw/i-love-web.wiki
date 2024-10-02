@@ -1,0 +1,14 @@
+### Typografie
+Leestekst heeft een:
+- minimale letter-grootte van 16px (1rem)
+- optimale regellengte van 10-12 woorden
+- regelafstand van 1.4
+
+`body {
+  font-size: 16px;
+  line-height: 1.4;
+}`
+
+`p {
+  max-width: 30rem;
+}`
