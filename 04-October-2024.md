@@ -1,2 +1,2 @@
 - Z-index heeft niet position: relative nodig?
-- clip-path
+- clip-path: https://bennettfeely.com/clippy/
