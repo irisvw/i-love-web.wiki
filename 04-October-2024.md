@@ -1,1 +1,2 @@
 - Z-index heeft niet position: relative nodig?
+- clip-path
