@@ -1,0 +1,17 @@
+Context: 
+- https://luckysoap.com/statements/handmadeweb.html
+- https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys
+- https://www.rollingstone.com/culture/culture-commentary/internet-future-about-to-get-weird-1234938403/
+
+Inspiratie:
+- https://gossipsweb.net/
+- https://thehtml.review/03/
+- https://taper.badquar.to/
+- https://theuselessweb.com/
+- https://anthology.rhizome.org/
+- https://mmm.page/explore
+- https://oneterabyteofkilobyteage.tumblr.com/
+- https://motherfuckingwebsite.com/
+- https://www.are.na/lucy-pham/channels
+- https://www.are.na/polina-lobanova/channels
+- https://www.are.na/kristoffer-tjalve/channels
