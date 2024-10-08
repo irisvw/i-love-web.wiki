@@ -1,3 +1,6 @@
+Vandaag geleerd:
+- De keyboard input element [bron (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd)
+
 Context: 
 - https://luckysoap.com/statements/handmadeweb.html
 - https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys
