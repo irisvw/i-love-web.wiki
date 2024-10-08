@@ -1,5 +1,6 @@
 Vandaag geleerd:
 - De keyboard input element [bron (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd)
+- Data attributes [bron (MDN)](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes)
 
 Context: 
 - https://luckysoap.com/statements/handmadeweb.html
