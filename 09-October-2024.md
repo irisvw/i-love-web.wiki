@@ -1,0 +1,7 @@
+### Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan. 
+De sprint review voorbereid en vragen voor de opdrachtgever opgeschreven. Begin met implementeren filters voor de galerij met JavaScript. De readme van de client website bijgewerkt.
+
+### Schrijf 3 leervragen over de stof die je vandaag hebt gekregen. (je hoeft de vraag niet te beantwoorden, alleen het bedenken van de vraag zorgt ervoor dat je de lesstof beter onthoudt)
+- Hoe bereid je een sprint review voor?
+- Wat is relevant in een readme?
+- Wat voor feedback kan ik verwachten in een sprint review?
