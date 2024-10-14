@@ -4,3 +4,4 @@
 
 Linkjes:
 - [A11y Checklist](https://www.a11yproject.com/checklist/)
+- [Language codes](https://www.w3schools.com/tags/ref_language_codes.asp)
