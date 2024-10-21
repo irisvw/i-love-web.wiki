@@ -5,3 +5,7 @@
 - Combined Loss - Sneeuwstorm
 - Blur/glare cataract - Onscherp zicht
 - Geel - Geel
+
+- Gebruik naast kleuren altijd alternatieve informatie
+- Gebruik onderscheidende kleuren
+- Teksten op plaatjes
