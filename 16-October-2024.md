@@ -3,8 +3,8 @@
 - Presentatie WCAG
 
 ### Wat heb ik vandaag geleerd?
-- Het <details> element
-- Het <dialog> element
+- Het `<details>` element
+- Het `<dialog>` element
 
 ### HTML Workshop
 - Links
