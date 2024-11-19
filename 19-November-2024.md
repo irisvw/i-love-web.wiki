@@ -1,2 +1,2 @@
-Voorkeur voor woff2
-fontsquirrel.com
+- Voorkeur voor woff2, evt fallback voor oudere browsers
+- fontsquirrel.com
