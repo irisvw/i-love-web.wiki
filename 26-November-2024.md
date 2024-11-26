@@ -1,0 +1,2 @@
+- color-scheme: light dark;
+- custom variable: --color: light-dark(#FFF, #000);
